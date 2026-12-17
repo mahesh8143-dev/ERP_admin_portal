@@ -1,0 +1,35 @@
+{
+  "name": "erp-admin-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Milk Products ERP Admin Portal built with React Native Web, TypeScript, NativeWind, and React Navigation",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-navigation/native": "^6.1.18",
+    "@react-navigation/native-stack": "^6.11.0",
+    "@reduxjs/toolkit": "^2.5.0",
+    "nativewind": "^2.0.11",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-native-safe-area-context": "^4.11.0",
+    "react-native-screens": "^3.34.0",
+    "react-native-web": "^0.19.13",
+    "react-redux": "^9.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/react-native": "^0.72.8",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "3.3.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}

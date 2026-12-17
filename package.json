@@ -1,0 +1,10 @@
+{
+  "name": "erp-project-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix erp-admin-portal run dev",
+    "build": "npm --prefix erp-admin-portal run build",
+    "typecheck": "npm --prefix erp-admin-portal run typecheck",
+    "preview": "npm --prefix erp-admin-portal run preview"
+  }
+}
